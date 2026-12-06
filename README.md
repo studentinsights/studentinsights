@@ -1,5 +1,8 @@
 # Student Insights
 
+> [!WARNING]
+> This project is archived.
+
 <div>
   <a style="margin-right: 5px; vertical-align: top; display: inline-block;" href="https://github.com/studentinsights/studentinsights/actions">
     <img height="24" src="https://github.com/studentinsights/studentinsights/workflows/Student%20Insights%20CI/badge.svg" alt="Build Status">
@@ -14,20 +17,10 @@ It’s people closest to the work, **within school communities** - teachers, you
 
 We need more than just systems for counting numbers - we need ways to more deeply connect and tell our stories to tackle **what matters for our students**.
 
-Learn more at [**studentinsights.org**](https://www.studentinsights.org).
-
-### Demo site
-Check out the [**demo site**](https://somerville-teacher-tool-demo.herokuapp.com/) with different roles:
-
-  - District admin: `uri@demo.studentinsights.org` (requires 2FA)
-  - K8 principal: `laura@demo.studentinsights.org`
-  - Kindergarten teacher: `vivian@demo.studentinsights.org`
-  - HS physics teacher: `hugo@demo.studentinsights.org`
-  - 9th grade counselor: `sofia@demo.studentinsights.org`
-
-All accounts use the password: `demo-password`.
-
 # Contributing
+> [!WARNING]
+> This project is archived.
+
 We'd love your help! Take a look at **[CONTRIBUTING.md](CONTRIBUTING.md)** for more information on ways educators, developers and others can get involved and contribute directly to the project.  You can also learn how to join our online chat channel and submit pull requests and join us in person at our weekly hack night with Code for Boston, in Kendall Square, Cambridge.
 
 ## Development Environment
@@ -179,4 +172,5 @@ You can use [heroku-pg-extras](https://github.com/heroku/heroku-pg-extras) to ge
 Heroku Postgres supports a maintenance window for standard database operations that require minutes of downtime.  See `heroku pg:maintenance`.
 
 # More information
-- Learn more at [studentinsights.org](https://www.studentinsights.org) or say hello@studentinsights.org!
+> [!WARNING]
+> This project is archived.
